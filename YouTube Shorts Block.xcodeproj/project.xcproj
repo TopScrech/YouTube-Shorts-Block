@@ -42,6 +42,12 @@
       },
     }, {
       "kind": "remote",
+      "repository": "https://github.com/TopScrech/SafariCover",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
       "repository": "https://github.com/TopScrech/ScrechKit",
       "version": {
         "up-to-next-major-version": "1.0.0",
@@ -122,6 +128,10 @@
         {
           "package": "FanControl-ad",
           "product-name": "FanControlAd",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "SafariCover",
+          "product-name": "SafariCover",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "ScrechKit",
