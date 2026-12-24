@@ -1,4 +1,5 @@
 import ScrechKit
+import FanControlAd
 
 struct SetupInstructions: View {
     private let steps: [LocalizedStringKey] = [
@@ -6,8 +7,6 @@ struct SetupInstructions: View {
         "Tap Focus mode for YouTube and turn on \"Allow Extension\"",
         "Open Safari, go to YouTube, then tap the AA button > Extensions > Focus mode for YouTube and allow it for this website"
     ]
-    
-    private let fanControlURL = URL(string: "https://fancontrol.dev?source=youtube-focus")!
     
     var body: some View {
         ScrollView {
@@ -51,7 +50,7 @@ struct SetupInstructions: View {
                 
                 Spacer()
                 
-                AdView(title: "FanControl", subtitle: "Keep Your Mac Cool and Quiet", url: fanControlURL)
+                FanControlAdView(source: "youtube-focus")
             }
             .toolbarAwareScenePadding()
             .frame(maxWidth: 520)

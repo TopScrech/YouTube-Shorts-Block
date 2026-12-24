@@ -38,6 +38,12 @@
     },
     {
       "kind": "remote",
+      "repository": "https://github.com/TopScrech/FanControl-ad",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
       "repository": "https://github.com/TopScrech/ScrechKit",
       "version": {
         "up-to-next-major-version": "1.0.0",
@@ -157,6 +163,10 @@
       ],
       "package-product-members": [
         {
+          "package": "FanControl-ad",
+          "product-name": "FanControlAd",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
           "package": "ScrechKit",
           "product-name": "ScrechKit",
           "build-phase": { "build-phase": "frameworks" },
