@@ -2,29 +2,23 @@ import ScrechKit
 
 struct SettingsView: View {
     var body: some View {
-        List {
-            Section {
-                let url = URL(string: "https://github.com/TopScrech/YouTube-Shorts-Block")!
-                
-                Link(destination: url) {
-                    HStack(spacing: 12) {
-                        Image(.gitHub)
-                            .resizable()
-                            .frame(24)
-                            .clipShape(.circle)
-                        
-                        Text("GitHub")
-                    }
+        Group {
+#if os(macOS)
+            if #available(macOS 13, *) {
+                Form {
+                    SettingsContentView()
                 }
-                .tint(.primary)
-            } footer: {
-                Text("Bug reports, feature requests & contributions are always welcome!")
-                    .secondary()
+                .formStyle(.grouped)
+            } else {
+                List {
+                    SettingsContentView()
+                }
             }
-            
-            Section {
-                PrivacyPolicyButton()
+#else
+            List {
+                SettingsContentView()
             }
+#endif
         }
         .navigationTitle("Settings")
     }
