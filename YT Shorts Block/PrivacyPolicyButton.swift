@@ -14,18 +14,24 @@ struct PrivacyPolicyButton: View {
     private let url = URL(string: "https://topscrech.dev/privacy.pdf")!
     
     var body: some View {
-        Button("Privacy Policy", systemImage: "doc.text") {
-#if os(macOS)
-            openURL(url)
-#else
-            safariCover = true
-#endif
+        Button(action: openPolicy) {
+            SettingsRowView("Privacy Policy") {
+                Image(systemName: "doc.text")
+                    .title3()
+                    .foregroundStyle(.tint)
+            }
         }
-#if os(macOS)
         .buttonStyle(.plain)
-#else
-        .foregroundStyle(.foreground)
+#if !os(macOS)
         .safariCover($safariCover, url: url)
+#endif
+    }
+    
+    private func openPolicy() {
+#if os(macOS)
+        openURL(url)
+#else
+        safariCover = true
 #endif
     }
 }
