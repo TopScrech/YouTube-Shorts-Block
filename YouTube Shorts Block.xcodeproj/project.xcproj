@@ -60,7 +60,7 @@
     { "path": "AGENTS.md" },
     {
       "kind": "folder",
-      "path": "YouTube Shorts Block",
+      "path": "YT Shorts Block",
       "target-membership": [
         "YouTube Shorts Block",
       ],
@@ -74,17 +74,17 @@
       ],
     }, {
       "kind": "folder",
-      "path": "YouTube Shorts Block Extension",
+      "path": "YT Shorts Block Extension",
       "opaque-folders": [
         "Resources/_locales",
         "Resources/images",
       ],
       "target-membership": [
-        "YouTube Shorts Block Extension",
+        "YT Shorts Block Extension",
       ],
       "membership-exceptions": [
         {
-          "target": "YouTube Shorts Block Extension",
+          "target": "YT Shorts Block Extension",
           "exclusions": [
             "Info.plist",
           ],
@@ -98,8 +98,8 @@
       "name": "Products",
       "children": [
         { "path": "<PRODUCTS>/Package Update Tools.bundle", "id": "64FB7D7103C4AFA4F40FB81B", "type": "wrapper.cfbundle", "index": false },
-        { "path": "<PRODUCTS>/Focus mode for YouTube.app", "id": "F36549D92F1F05460076EF1F", "type": "wrapper.application", "index": false },
-        { "path": "<PRODUCTS>/YouTube Shorts Block Extension.appex", "id": "F36549F62F1F05470076EF1F", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "YouTube Shorts Block/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
+        { "path": "<PRODUCTS>/Focus mode for YT.app", "id": "F36549D92F1F05460076EF1F", "type": "wrapper.application", "index": false },
+        { "path": "<PRODUCTS>/YT Shorts Block Extension.appex", "id": "F36549F62F1F05470076EF1F", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "YouTube Shorts Block/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
       ],
     },
   ],
@@ -107,12 +107,12 @@
     {
       "name": "YouTube Shorts Block",
       "id": "F36549D82F1F05460076EF1F",
-      "product": "Products/Focus mode for YouTube.app",
+      "product": "Products/Focus mode for YT.app",
       "product-type": "application",
       "dependencies": [
         "Check Package Updates",
         { "kind": "package", "package": "SwiftLintPlugins", "product-name": "SwiftLintBuildToolPlugin", "product-type": "build-tool-plugin" },
-        "YouTube Shorts Block Extension",
+        "YT Shorts Block Extension",
       ],
       "build-phases": [
         "compile-sources",
@@ -150,7 +150,7 @@
         "ENABLE_HARDENED_RUNTIME": "YES",
         "ENABLE_OUTGOING_NETWORK_CONNECTIONS": "YES",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_FILE": "YouTube Shorts Block/Info.plist",
+        "INFOPLIST_FILE": "YT Shorts Block/Info.plist",
         "INFOPLIST_KEY_CFBundleDisplayName": "YT Focus",
         "INFOPLIST_KEY_ITSAppUsesNonExemptEncryption": "NO",
         "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.productivity",
@@ -169,7 +169,7 @@
           "WebKit",
         ],
         "PRODUCT_BUNDLE_IDENTIFIER": "dev.topscrech.YouTube-Shorts-Block",
-        "PRODUCT_NAME": "Focus mode for YouTube",
+        "PRODUCT_NAME": "Focus mode for YT",
         "PROVISIONING_PROFILE_SPECIFIER": "",
         "REGISTER_APP_GROUPS": "YES",
         "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
@@ -184,9 +184,9 @@
         "TARGETED_DEVICE_FAMILY": "1,2",
       },
     }, {
-      "name": "YouTube Shorts Block Extension",
+      "name": "YT Shorts Block Extension",
       "id": "F36549F52F1F05470076EF1F",
-      "product": "Products/YouTube Shorts Block Extension.appex",
+      "product": "Products/YT Shorts Block Extension.appex",
       "product-type": "app-extension",
       "dependencies": [
         "Check Package Updates",
@@ -206,7 +206,7 @@
         "ENABLE_HARDENED_RUNTIME": "YES",
         "ENABLE_OUTGOING_NETWORK_CONNECTIONS": "YES",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_FILE": "YouTube Shorts Block Extension/Info.plist",
+        "INFOPLIST_FILE": "YT Shorts Block Extension/Info.plist",
         "INFOPLIST_KEY_CFBundleDisplayName": "YT Focus",
         "INFOPLIST_KEY_ITSAppUsesNonExemptEncryption": "NO",
         "INFOPLIST_KEY_NSHumanReadableCopyright": "",
